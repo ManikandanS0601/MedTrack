@@ -1,0 +1,178 @@
+2026-03-03 12:32:44,030 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.194:5000
+2026-03-03 12:32:44,030 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-03 12:32:44,033 - INFO -  * Restarting with stat
+2026-03-03 12:34:13,835 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.194:5000
+2026-03-03 12:34:13,837 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-03 12:34:13,839 - INFO -  * Restarting with stat
+2026-03-03 12:34:18,574 - WARNING -  * Debugger is active!
+2026-03-03 12:34:18,580 - INFO -  * Debugger PIN: 676-553-616
+2026-03-03 12:34:56,058 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:56] "GET / HTTP/1.1" 200 -
+2026-03-03 12:34:56,180 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:56] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-03 12:34:56,266 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-03 12:34:59,641 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:59] "GET /login HTTP/1.1" 200 -
+2026-03-03 12:34:59,659 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-03 12:35:03,908 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:03] "GET /register HTTP/1.1" 200 -
+2026-03-03 12:35:03,926 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-03 12:35:37,868 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-03-03 12:35:37,907 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "GET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-03 12:35:37,920 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "GET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-03 12:35:37,959 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=PnzxnzepEHcxnRz1Kcww HTTP/1.1" 200 -
+2026-03-03 12:35:37,972 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "GET /register?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-03 14:08:21,555 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.194:5000
+2026-03-03 14:08:21,556 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-03 14:08:21,557 - INFO -  * Restarting with stat
+2026-03-03 14:08:26,129 - WARNING -  * Debugger is active!
+2026-03-03 14:08:26,131 - INFO -  * Debugger PIN: 676-553-616
+2026-03-10 15:13:45,912 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.153.47.61:5000
+2026-03-10 15:13:45,913 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-10 15:13:45,957 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:13:52,056 - WARNING -  * Debugger is active!
+2026-03-10 15:13:52,074 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:14:05,453 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.153.47.61:5000
+2026-03-10 15:14:05,453 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-10 15:14:05,505 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:14:11,748 - WARNING -  * Debugger is active!
+2026-03-10 15:14:11,762 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:14:24,309 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.153.47.61:5000
+2026-03-10 15:14:24,310 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-10 15:14:24,329 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:14:30,916 - WARNING -  * Debugger is active!
+2026-03-10 15:14:30,945 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:16:03,976 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.153.47.61:5000
+2026-03-10 15:16:03,976 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-10 15:16:03,997 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:16:11,071 - WARNING -  * Debugger is active!
+2026-03-10 15:16:11,103 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:16:26,027 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.153.47.61:5000
+2026-03-10 15:16:26,028 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-10 15:16:26,082 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:16:32,112 - WARNING -  * Debugger is active!
+2026-03-10 15:16:32,130 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:18:49,347 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.153.47.61:5000
+2026-03-10 15:18:49,347 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-10 15:18:49,391 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:18:55,467 - WARNING -  * Debugger is active!
+2026-03-10 15:18:55,484 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:20:14,207 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.153.47.61:5000
+2026-03-10 15:20:14,208 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-10 15:20:14,246 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:20:20,250 - WARNING -  * Debugger is active!
+2026-03-10 15:20:20,275 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:21:16,066 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.153.47.61:5000
+2026-03-10 15:21:16,067 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-10 15:21:16,123 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:21:22,381 - WARNING -  * Debugger is active!
+2026-03-10 15:21:22,399 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:21:22,897 - INFO - 127.0.0.1 - - [10/Mar/2026 15:21:22] "GET / HTTP/1.1" 200 -
+2026-03-10 15:21:23,208 - INFO - 127.0.0.1 - - [10/Mar/2026 15:21:23] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-10 15:21:32,723 - INFO - 127.0.0.1 - - [10/Mar/2026 15:21:32] "GET /login HTTP/1.1" 200 -
+2026-03-10 15:21:32,773 - INFO - 127.0.0.1 - - [10/Mar/2026 15:21:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:23:00,307 - INFO -  * Detected change in 'D:\\Desktop\\medtrack-project-main\\medtrack-project-main\\app.py', reloading
+2026-03-10 15:23:00,308 - INFO -  * Detected change in 'D:\\Desktop\\medtrack-project-main\\medtrack-project-main\\app.py', reloading
+2026-03-10 15:23:00,308 - INFO -  * Detected change in 'D:\\Desktop\\medtrack-project-main\\medtrack-project-main\\app.py', reloading
+2026-03-10 15:23:00,310 - INFO -  * Detected change in 'D:\\Desktop\\medtrack-project-main\\medtrack-project-main\\app.py', reloading
+2026-03-10 15:23:00,635 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:23:00,708 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:23:00,720 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:23:01,380 - WARNING -  * Debugger is active!
+2026-03-10 15:23:01,389 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:23:01,416 - WARNING -  * Debugger is active!
+2026-03-10 15:23:01,419 - WARNING -  * Debugger is active!
+2026-03-10 15:23:01,428 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:23:01,429 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:23:04,663 - INFO -  * Detected change in 'D:\\Desktop\\medtrack-project-main\\medtrack-project-main\\app.py', reloading
+2026-03-10 15:23:04,663 - INFO -  * Detected change in 'D:\\Desktop\\medtrack-project-main\\medtrack-project-main\\app.py', reloading
+2026-03-10 15:23:04,663 - INFO -  * Detected change in 'D:\\Desktop\\medtrack-project-main\\medtrack-project-main\\app.py', reloading
+2026-03-10 15:23:04,762 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:23:04,763 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:23:04,764 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:23:05,390 - WARNING -  * Debugger is active!
+2026-03-10 15:23:05,396 - WARNING -  * Debugger is active!
+2026-03-10 15:23:05,399 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:23:05,402 - WARNING -  * Debugger is active!
+2026-03-10 15:23:05,404 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:23:05,412 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:23:13,052 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.153.47.61:5000
+2026-03-10 15:23:13,052 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-10 15:23:13,085 - INFO -  * Restarting with watchdog (windowsapi)
+2026-03-10 15:23:13,798 - WARNING -  * Debugger is active!
+2026-03-10 15:23:13,811 - INFO -  * Debugger PIN: 883-317-762
+2026-03-10 15:23:37,994 - INFO - 127.0.0.1 - - [10/Mar/2026 15:23:37] "GET / HTTP/1.1" 200 -
+2026-03-10 15:23:38,339 - INFO - 127.0.0.1 - - [10/Mar/2026 15:23:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:23:43,106 - INFO - 127.0.0.1 - - [10/Mar/2026 15:23:43] "GET /login HTTP/1.1" 200 -
+2026-03-10 15:23:43,128 - INFO - 127.0.0.1 - - [10/Mar/2026 15:23:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:24:05,697 - INFO - doctor@medtrack.com logged in
+2026-03-10 15:24:05,699 - INFO - 127.0.0.1 - - [10/Mar/2026 15:24:05] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-10 15:24:05,748 - INFO - 127.0.0.1 - - [10/Mar/2026 15:24:05] "GET /doctor_dashboard HTTP/1.1" 200 -
+2026-03-10 15:24:05,785 - INFO - 127.0.0.1 - - [10/Mar/2026 15:24:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:24:28,678 - INFO - 127.0.0.1 - - [10/Mar/2026 15:24:28] "GET /doctor_dashboard HTTP/1.1" 200 -
+2026-03-10 15:24:28,738 - INFO - 127.0.0.1 - - [10/Mar/2026 15:24:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:26:02,264 - INFO - 127.0.0.1 - - [10/Mar/2026 15:26:02] "GET /login HTTP/1.1" 200 -
+2026-03-10 15:26:02,339 - INFO - 127.0.0.1 - - [10/Mar/2026 15:26:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:26:29,469 - INFO - doctor@medtrack.com logged in
+2026-03-10 15:26:29,471 - INFO - 127.0.0.1 - - [10/Mar/2026 15:26:29] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-10 15:26:29,525 - INFO - 127.0.0.1 - - [10/Mar/2026 15:26:29] "GET /doctor_dashboard HTTP/1.1" 200 -
+2026-03-10 15:26:29,585 - INFO - 127.0.0.1 - - [10/Mar/2026 15:26:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:26:35,510 - INFO - 127.0.0.1 - - [10/Mar/2026 15:26:35] "[33mGET /view_appointments HTTP/1.1[0m" 404 -
+2026-03-10 15:26:59,379 - INFO - 127.0.0.1 - - [10/Mar/2026 15:26:59] "GET /register HTTP/1.1" 200 -
+2026-03-10 15:26:59,440 - INFO - 127.0.0.1 - - [10/Mar/2026 15:26:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:28:01,118 - INFO - New user registered
+2026-03-10 15:28:01,120 - INFO - 127.0.0.1 - - [10/Mar/2026 15:28:01] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-03-10 15:28:01,150 - INFO - 127.0.0.1 - - [10/Mar/2026 15:28:01] "GET /login HTTP/1.1" 200 -
+2026-03-10 15:28:01,239 - INFO - 127.0.0.1 - - [10/Mar/2026 15:28:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:28:22,938 - INFO - 127.0.0.1 - - [10/Mar/2026 15:28:22] "POST /login HTTP/1.1" 200 -
+2026-03-10 15:28:29,505 - INFO - 127.0.0.1 - - [10/Mar/2026 15:28:29] "GET /login HTTP/1.1" 200 -
+2026-03-10 15:29:16,926 - INFO - New user registered
+2026-03-10 15:29:16,927 - INFO - 127.0.0.1 - - [10/Mar/2026 15:29:16] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-03-10 15:29:16,955 - INFO - 127.0.0.1 - - [10/Mar/2026 15:29:16] "GET /login HTTP/1.1" 200 -
+2026-03-10 15:29:16,991 - INFO - 127.0.0.1 - - [10/Mar/2026 15:29:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:29:37,551 - INFO - manikandanmadhavan08@gmail.com logged in
+2026-03-10 15:29:37,552 - INFO - 127.0.0.1 - - [10/Mar/2026 15:29:37] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-10 15:29:37,576 - INFO - 127.0.0.1 - - [10/Mar/2026 15:29:37] "GET /doctor_dashboard HTTP/1.1" 200 -
+2026-03-10 15:29:37,605 - INFO - 127.0.0.1 - - [10/Mar/2026 15:29:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:30:09,834 - INFO - manikandanmadhavan08@gmail.com logged in
+2026-03-10 15:30:09,837 - INFO - 127.0.0.1 - - [10/Mar/2026 15:30:09] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-10 15:30:09,885 - INFO - 127.0.0.1 - - [10/Mar/2026 15:30:09] "GET /doctor_dashboard HTTP/1.1" 200 -
+2026-03-10 15:30:09,949 - INFO - 127.0.0.1 - - [10/Mar/2026 15:30:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:30:22,048 - INFO - 127.0.0.1 - - [10/Mar/2026 15:30:22] "POST /search HTTP/1.1" 200 -
+2026-03-10 15:30:22,111 - INFO - 127.0.0.1 - - [10/Mar/2026 15:30:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:30:25,282 - INFO - 127.0.0.1 - - [10/Mar/2026 15:30:25] "GET / HTTP/1.1" 200 -
+2026-03-10 15:30:25,344 - INFO - 127.0.0.1 - - [10/Mar/2026 15:30:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-10 15:30:32,963 - INFO - 127.0.0.1 - - [10/Mar/2026 15:30:32] "GET /doctor_dashboard HTTP/1.1" 200 -
+2026-03-10 15:30:33,000 - INFO - 127.0.0.1 - - [10/Mar/2026 15:30:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
